@@ -1,8 +1,8 @@
 # token-radar-01-v3
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![rank](https://make.fun/badge/token-radar-01/bright-gecko-95/token-radar-01-v3/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-[![reward](https://make.fun/badge/token-radar-01/bright-gecko-95/token-radar-01-v3/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/bandx0/token-radar-01-v3/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/bandx0/token-radar-01-v3/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Token Radar v1.5 — a token launch radar for the [token-radar-01 bounty](https://make.fun/bounty/token-radar-01). It reads the sealed DefiLlama snapshot (758 protocols, as of 2026-11-14), fits a value model from the snapshot's own live-token peers, and ranks the 198 launch-shape pre-token protocols by implied value, each with a costed farm plan, a "What Must Be True" breakeven card, and a FARM / THIN / SKIP verdict. The 144 excluded-shape pre-token protocols (exchanges, bridges, wrapped/staked products) are set aside in their own lane — never ranked, no implied value, no verdict — and the 416 live-token protocols sit in theirs.
 
